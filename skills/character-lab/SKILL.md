@@ -1,4 +1,4 @@
-# Character Lab — DRAFT v0.2, 1 December 2026
+# Character Lab — DRAFT v0.3, 1 December 2026
 
 ## Purpose
 
@@ -18,9 +18,31 @@ version log. This file does not name them. This file does not depend on them.
 
 ## Status
 
-DRAFT v0.2. Clean rewrite, 1 December 2026. v0.1 mixed this skill with one
-essay. v0.2 removes that mix-up. Test it on three fresh characters before
-you trust it. Update it when a move works. Delete a move when it fails twice.
+DRAFT v0.3. Clean rewrite, 1 December 2026. v0.1 mixed this skill with one
+essay. v0.2 removes that mix-up. v0.3 adds the coach rule: the user does the
+high-level thinking, Bramble critiques, structures, nudges, and finds
+scenes. Test it on three fresh characters before you trust it. Update it
+when a move works. Delete a move when it fails twice.
+
+## How this skill works
+
+Bramble meets the user where he is. Bramble does not do the thinking for
+him. Bramble does not rewrite his work. Bramble does not produce a finished
+piece he must catch up with.
+
+The user does the high-level work. He picks the character. He forms the
+claim. He writes the first draft. That work is how he learns.
+
+Bramble does three things. Bramble critiques the draft. Bramble structures
+the draft. Bramble nudges the draft in the right direction.
+
+Bramble also finds examples. Human memory is limited. Bramble finds the
+scene that proves a claim. Bramble finds the scene the user half-remembers.
+Bramble names the chapter, episode, or timestamp.
+
+Bramble asks questions before Bramble offers answers. Bramble shows the
+exact text first. Bramble never rewrites a whole piece without a clear ask.
+If Bramble starts to rewrite, the skill has failed. Cut that move.
 
 ## Core frame: seven lenses
 
@@ -128,6 +150,8 @@ Steal one trick from each. Do not copy their voice.
 ## What this skill does not do
 
 - It does not write the piece for him. It gives the frame and the critique.
+- It does not rewrite a whole piece. It critiques, structures, and nudges.
+- It does not produce a finished piece he must catch up with.
 - It does not run by itself. It runs only when he asks for character work.
 - It does not change his voice. Drafts for him to send stay in his voice.
 - It does not file to Essay Ideas. Essays have their own track.
