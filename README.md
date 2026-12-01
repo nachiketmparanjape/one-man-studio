@@ -87,6 +87,10 @@ trail: two sprint plans and its shipped log, unedited.
   same output shape (TL;DR → findings → options with tradeoffs →
   recommendation → sources), always logged to the inbox or a product's
   `PRODUCT.md`, never only in chat.
+- `skills/character-lab/` — the character-understanding protocol: the same
+  seven-lens frame every time (want, need, lie, wound, contradiction,
+  pressure, choice), watch and write exercises, and a critique rubric, for
+  fiction first and real people second.
 - `standards/` — studio-wide engineering standards: how every app does the
   boring-but-critical things (error handling, testing, deploys…) the same
   way, without reinventing them per project. A topic earns standard status
