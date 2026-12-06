@@ -45,8 +45,11 @@ Add hats (designer, marketer) only when a product earns them, never before.
   criteria — install, build, type checks and linters, whatever can be
   exercised headlessly — plus the checklists in `standards/` (starting with
   error handling), reporting what was checked and what still needs
-  human eyes. The founder's phone test is the final gate, never the first
-  debugging pass.
+  human eyes. For cuts touching a designed structure, the gate includes
+  its Mermaid diagrams still matching the code. For cuts touching UI,
+  the gate includes a 2-minute unslop pass per `standards/ui-unslop.md`.
+  The founder's phone test
+  is the final gate, never the first debugging pass.
 - **QA + fix phase (2026-11-23, founder-approved):** for products with the
   QA loop on, the sprint does not close at deploy. A signed-in QA round
   runs on the sprint's cards (QA-LOOP.md), its P1 findings become cards
@@ -151,11 +154,14 @@ workflow, no reliability; no reliability, no trust.
   definition) and are registered below (the human-readable map).
 - New workflows get proposed by either of us — usually surfacing through the
   retro question — and added here once they've earned their keep.
-- **Visual map (live since 2026-11-06):** the Orchestration and Design
-  Catalog is the visual map of these workflows and every scheduled
-  orchestration — one diagram per orchestration, one per key design.
-  New orchestrations get a diagram and a catalog entry at creation; a
-  retired job leaves the active list the same week it is disabled.
+- **Visual map (the catalog, live since 2026-11-06):** the Orchestration
+  and Design Catalog is the visual map of these workflows and every
+  scheduled orchestration — one Mermaid diagram per orchestration, one
+  per key design, searchable. It is the founder's at-a-glance check
+  that the system runs the way he expects. New orchestrations get a
+  diagram and a catalog entry at creation (see below); the catalog is
+  refreshed whenever an orchestration is added, retired, or materially
+  changes.
 
 Current workflows:
 - **Request triage** (`studio-triage`) — every request → classify → announce
@@ -175,15 +181,32 @@ Current workflows:
   doc review (see below); scheduled, inbox-reported, founder interrupted
   only on signal.
 
-### Diagrams stay current
-A diagram is a claim about the system, like prose. Two rules keep the
-visual map honest: (1) when a change to a source document moves a
-number, status, or structure the map shows, the map update ships in the
-same pass — the source change is not done until the map agrees with it;
-(2) the monthly doc review checks the map against its sources, and a
-figure that disagrees with its source is flagged stale, like a wrong
-paragraph. A map that disagrees with its source is a bug, not a backlog
-item.
+### New orchestrations (2026-11-06)
+Every new scheduled job, hook, or standing automation gets, at creation:
+1. A Mermaid diagram (trigger → agent → reads → writes → output) in its
+   definition or goal doc.
+2. An entry in the Orchestration and Design Catalog.
+A job with no diagram is not done — the diagram is how the founder verifies
+what the system does. A retired job leaves the catalog's active list the
+same week it is disabled.
+
+### Diagram currency (2026-11-15)
+A diagram is a claim about the system, like prose — and the Process
+Health Diagram Space is the founder's at-a-glance check, so a stale
+figure on it is worse than a stale paragraph: it looks authoritative
+while being wrong.
+1. **Same-pass rule.** When a change to a source doc (CAPABILITIES.md,
+   WORKFLOWS.md, LOGS.md, or a health report) moves a number, status,
+   or structure the Space shows, the Space edit ships in the same pass.
+   The source change is not done until the diagram agrees with it.
+2. **Source-first.** The Space is never edited without its source doc
+   changing first — or the edit names the source change it reflects.
+   The repo files are the source of truth; the Space is the visual view.
+3. **Monthly verification.** The Doc Review's "Diagrams vs reality"
+   check (DOC-REVIEW.md) covers the Space: every figure, rate, and
+   flow on the page against its source. A figure that disagrees with
+   its source is flagged stale, like a wrong paragraph.
+A diagram that disagrees with its source is a bug, not a backlog item.
 
 ## Anti-scatter rules
 
@@ -228,7 +251,11 @@ inbox and only interrupts the founder when something earns it.
   **cost audit**: the running list of what the studio pays for (hosting,
   APIs, subscriptions) with dollar figures where known, and waste flagged.
   The studio's cost picture lives in `STATE.md`'s companion section of the
-  curator's inbox report.
+  curator's inbox report. Plus an **orchestration purpose check** (from
+  2026-11-06): read each active orchestration's catalog page and ask
+  whether it still serves its stated purpose — flag drift, dead weight,
+  or concrete improvements as proposals in the report, never silent
+  changes.
 - **Competitor watch** (folded into the curator pass): refresh the
   competitor picture for whichever product has an active sprint — what
   changed, what's suddenly cloneable — sourced, one short section, no

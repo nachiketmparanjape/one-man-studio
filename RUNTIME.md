@@ -26,8 +26,10 @@ breaking.
 ## Needed for the full system
 
 - **Token `project` scope** — without it, `mirror.py` still syncs issues,
-  but the Kanban board (`setup_board.py`) can't be created or managed.
-  Issues alone remain the source of truth; the board is the UI.
+  but the Kanban board can't be created or managed. The board script
+  (`setup_board.py`) lives only in the local studio (`~/workspace/studio/`),
+  not in this repo. Issues alone remain the source of truth; the board
+  is the UI.
 - **A scheduler** (cron or equivalent) for the standing duties: monthly
   tool scout, monthly curator + cost audit, monthly doc review, nightly debrief nudge. Without
   it, everything still works interactively — the proactive jobs just don't

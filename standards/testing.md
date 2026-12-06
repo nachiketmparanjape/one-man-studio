@@ -90,5 +90,8 @@ Before any cut reaches the founder's phone:
       emulator (with `demo-` project ids), not mocks
 - [ ] Security-rules changes carry succeed/fail tests per `allow` line
 - [ ] E2E critical paths pass (or a note says why this cut has none)
+- [ ] UI-touching cuts: 2-minute unslop pass per `ui-unslop.md`
+      (badges, headlines, CTA, contrast, loading states) — or a note
+      says why this cut has no UI
 - [ ] The report states what was checked per layer and what still needs
       human eyes — no blanket "it works"
