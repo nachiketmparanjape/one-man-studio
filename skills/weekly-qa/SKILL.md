@@ -5,6 +5,11 @@ description: Run the signed-in QA round on a web app. Scope the round, test the 
 
 # QA round
 
+> **Purpose:** OPERATE — the operable form of QA-LOOP.md: how to run one signed-in QA round, file findings under a hard cap, and report.
+> **Earns its place if:** every round leaves a report and filed cards, and the next round's scope is set.
+> **Owner:** Bramble. **Status:** living.
+> **Last verified:** 2026-12-06, against a full read of the file (doc review 2026-12 repair batch).
+
 Run one QA round. The protocol lives in `~/workspace/studio/QA-LOOP.md`. Read it before each round. This skill is the operable form of that file.
 
 ## Before the round
